@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 Primary Colors -->
+    <color name="primary">#006C51</color>
+    <color name="primary_dark">#004D3D</color>
+    <color name="primary_light">#00A881</color>
+
+    <!-- Material 3 Secondary Colors -->
+    <color name="secondary">#4A6359</color>
+    <color name="secondary_dark">#2F4942</color>
+    <color name="secondary_light">#667F73</color>
+
+    <!-- Material 3 Tertiary Colors -->
+    <color name="tertiary">#3E5F7B</color>
+    <color name="tertiary_dark">#284565</color>
+    <color name="tertiary_light">#567A96</color>
+
+    <!-- Material 3 Error Colors -->
+    <color name="error">#BA1A1A</color>
+    <color name="error_dark">#93000A</color>
+    <color name="error_light">#FFDAD6</color>
+
+    <!-- Background Colors -->
+    <color name="background">#FAFDFA</color>
+    <color name="background_dark">#191C1A</color>
+
+    <!-- Surface Colors -->
+    <color name="surface">#F8FBF8</color>
+    <color name="surface_dark">#191C1A</color>
+    <color name="surface_variant">#DBE5DD</color>
+    <color name="surface_variant_dark">#3F4945</color>
+
+    <!-- On Colors (text on primary/secondary/etc) -->
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_primary_dark">#003828</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_tertiary">#FFFFFF</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="on_background">#191C1A</color>
+    <color name="on_background_dark">#E1E3DF</color>
+    <color name="on_surface">#191C1A</color>
+    <color name="on_surface_dark">#E1E3DF</color>
+
+    <!-- Outline -->
+    <color name="outline">#6F7976</color>
+    <color name="outline_dark">#899390</color>
+
+    <!-- Confidence Colors -->
+    <color name="confidence_high">#00A881</color>
+    <color name="confidence_medium">#FFB300</color>
+    <color name="confidence_low">#F44336</color>
+
+    <!-- AR Overlay Colors -->
+    <color name="ar_anchor">#FF5722</color>
+    <color name="ar_plane">#4CAF50</color>
+    <color name="ar_measurement_line">#2196F3</color>
+
+    <!-- Basic Colors -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>
