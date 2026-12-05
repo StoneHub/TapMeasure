@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A ruler, tilted 45 degrees, inside the adaptive icon's 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="-45">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M22,44h64v20h-64z" />
+        <path
+            android:fillColor="#006C51"
+            android:pathData="M28,44h2v10h-2z M36,44h2v6h-2z M44,44h2v10h-2z M52,44h2v6h-2z M60,44h2v10h-2z M68,44h2v6h-2z M76,44h2v10h-2z" />
+    </group>
+</vector>

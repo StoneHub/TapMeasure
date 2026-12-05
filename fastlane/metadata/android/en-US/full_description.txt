@@ -1,0 +1,13 @@
+AR Dimension (TapMeasure) is an early-stage Android app for measuring rooms and objects with the phone camera. It combines Google ARCore for plane detection and anchors with the Google Gemini Vision API for scene analysis.
+
+This is a development build. Measurement is not finished yet: the app opens, asks for camera permission and starts an ARCore session and camera capture, but it does not yet show dimensions.
+
+Built so far:
+<ul>
+<li>ARCore session handling, plane detection (floor, wall, ceiling) and anchor tracking</li>
+<li>Camera frame capture with runtime permission handling</li>
+<li>A Gemini Vision client with structured prompts and response parsing</li>
+<li>A local Room database for saved measurements</li>
+</ul>
+
+Requirements: an ARCore-supported device with Google Play Services for AR, Android 9 or later. Gemini analysis needs an API key at build time; release builds do not include one.
