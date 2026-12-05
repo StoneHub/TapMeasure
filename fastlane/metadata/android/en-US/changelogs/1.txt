@@ -1,0 +1,1 @@
+First build published through Monroe Stone's F-Droid repo. Development preview: measurement is not finished yet.

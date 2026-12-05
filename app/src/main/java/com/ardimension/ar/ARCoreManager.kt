@@ -28,6 +28,7 @@ class ARCoreManager(private val context: Context) {
 
     private var session: Session? = null
     private var isSessionInitialized = false
+    private var lastFrame: com.google.ar.core.Frame? = null
 
     /**
      * Checks if the device supports ARCore and initializes the session.
@@ -197,7 +198,8 @@ class ARCoreManager(private val context: Context) {
      */
     fun getTrackingState(): TrackingState? {
         return try {
-            session?.camera?.trackingState
+            // Tracking state lives on the camera of the most recent frame from update().
+            lastFrame?.camera?.trackingState
         } catch (e: Exception) {
             AppLogger.error(TAG, "Error getting tracking state", e)
             null
@@ -221,7 +223,7 @@ class ARCoreManager(private val context: Context) {
      */
     fun update(): com.google.ar.core.Frame? {
         return try {
-            session?.update()
+            session?.update().also { lastFrame = it }
         } catch (e: CameraNotAvailableException) {
             AppLogger.error(TAG, "Camera not available during update", e)
             null
