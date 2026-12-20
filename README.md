@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Archived, December 2026.** This was an early ARCore and Gemini Vision experiment, and it was never finished or released. Its successor is AR Kit Measure, which measures on the device without a cloud API and is available from [my F-Droid repo](https://monroes.tech/fdroid/repo).
+
 # AR Dimension
 
 **Intelligent AR measurement app for Android**
